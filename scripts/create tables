@@ -1,0 +1,57 @@
+-- create cust_info table
+CREATE TABLE bronze.crm_cust_info (
+	cst_id INT,
+	cst_key NVARCHAR(50),
+	cst_firstname NVARCHAR(50),
+	cst_lastname NVARCHAR(50),
+	cst_material_status NVARCHAR(50),
+	cst_gndr NVARCHAR(50),
+	cst_create_date DATE
+);
+
+-- create product info table
+CREATE TABLE bronze.crm_prd_info (
+	prd_id INT,
+	prd_key NVARCHAR(50),
+	prd_nm NVARCHAR(50),
+	prd_cost INT,
+	prd_line NVARCHAR(50),
+	prd_start_dt DATE,
+	prd_end_dt DATE
+);
+
+-- create sales details table
+CREATE TABLE bronze.crm_sales_details (
+	sls_ord_num NVARCHAR(50),
+	sls_prd_key NVARCHAR(50),
+	sls_cust_id INT,
+	sls_order_dt DATE,
+	sls_ship_dt DATE,
+	sls_due_dt DATE,
+	sls_sales INT,
+	sls_quantity INT,
+	sls_price INT
+
+);
+
+-- create location table
+CREATE TABLE bronze.crm_location (
+	loc_cid NVARCHAR(50),
+	loc_cntry NVARCHAR(50)
+);
+
+-- create product category table
+CREATE TABLE bronze.crm_px_cat (
+	px_id NVARCHAR(50),
+	px_cat NVARCHAR(50),
+	px_subcat NVARCHAR(50),
+	px_maintenance NVARCHAR(50)
+);
+
+-- create cust table
+CREATE TABLE bronze.crm_cust (
+	cust_cid NVARCHAR(50),
+	cust_bdate DATE,
+	cust_gen NVARCHAR(50)
+);
+
