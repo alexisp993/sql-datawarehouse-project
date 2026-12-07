@@ -35,23 +35,23 @@ CREATE TABLE bronze.crm_sales_details (
 );
 
 -- create location table
-CREATE TABLE bronze.crm_location (
-	loc_cid NVARCHAR(50),
-	loc_cntry NVARCHAR(50)
+CREATE TABLE bronze.erp_loc_a101 (
+	cid NVARCHAR(50),
+	cntry NVARCHAR(50)
 );
 
 -- create product category table
-CREATE TABLE bronze.crm_px_cat (
-	px_id NVARCHAR(50),
-	px_cat NVARCHAR(50),
-	px_subcat NVARCHAR(50),
-	px_maintenance NVARCHAR(50)
+CREATE TABLE bronze.erp_px_cat_g1v2 (
+	id NVARCHAR(50),
+	cat NVARCHAR(50),
+	subcat NVARCHAR(50),
+	maintenance NVARCHAR(50)
 );
 
 -- create cust table
-CREATE TABLE bronze.crm_cust (
-	cust_cid NVARCHAR(50),
-	cust_bdate DATE,
-	cust_gen NVARCHAR(50)
+CREATE TABLE bronze.erp_cust_az12 (
+	cid NVARCHAR(50),
+	bdate DATE,
+	gen NVARCHAR(50)
 );
 
