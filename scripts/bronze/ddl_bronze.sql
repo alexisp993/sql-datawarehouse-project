@@ -1,3 +1,14 @@
+/*
+====================================================================================
+DDL Script: Create Bronze Tables
+====================================================================================
+Script Purpose:
+		This script creates tables in the 'bronze' schema, dropping existing tables
+		if they already exist.
+	Run this script to re-define the DDL structure of 'bronze' tables
+====================================================================================
+*/
+
 -- create cust_info table
 IF OBJECT_ID ('bronze.crm_cust_info', 'U') IS NOT NULL
 	DROP TABLE bronze.crm_cust_info;
@@ -78,4 +89,3 @@ CREATE TABLE bronze.erp_cust_az12 (
 	bdate DATE,
 	gen NVARCHAR(50)
 );
-
